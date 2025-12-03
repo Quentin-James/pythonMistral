@@ -1,12 +1,16 @@
+// File: `src/app/app.ts`
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import {PromptPageComponent} from './Components/prompt-page/prompt-page';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet, PromptPageComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
 export class App {
   protected readonly title = signal('MistralPromptAngular');
 }
+

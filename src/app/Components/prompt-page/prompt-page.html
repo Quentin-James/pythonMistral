@@ -1,0 +1,49 @@
+<div class="box-shadow"></div>
+<ion-title>Describe your idea</ion-title>
+<ion-list>
+  <ion-textarea
+    placeholder="I want to build a..."
+    [autoGrow]="true"
+    value=""
+  ></ion-textarea>
+</ion-list>
+
+<ion-title>Choose your stack</ion-title>
+<ion-list>
+  <ion-item [button]="true" (click)="setSelectedFile('frontend')">
+    <ion-label>Frontend</ion-label>
+  </ion-item>
+  <ion-item [button]="true" (click)="setSelectedFile('backend')">
+    <ion-label>Backend</ion-label>
+  </ion-item>
+  <ion-item [button]="true" (click)="setSelectedFile('both')">
+    <ion-label>Full-stack / Both</ion-label>
+  </ion-item>
+</ion-list>
+
+<!-- Lists of frameworks -->
+<ion-list>
+  <ng-container *ngIf="selectedFile === 'frontend'">
+    <ion-list-header>Frameworks Frontend</ion-list-header>
+    <ion-item [button]="true" *ngFor="let fw of frontendFrameworks">{{ fw }}</ion-item>
+  </ng-container>
+
+  <ng-container *ngIf="selectedFile === 'backend'">
+    <ion-list-header>Frameworks Backend</ion-list-header>
+    <ion-item [button]="true" *ngFor="let bw of backendFrameworks">{{ bw }}</ion-item>
+  </ng-container>
+
+  <ng-container *ngIf="selectedFile === 'both'">
+    <ion-list-header>Frameworks Full-stack / Both</ion-list-header>
+    <ion-item [button]="true" *ngFor="let b of bothFrameworks">{{ b }}</ion-item>
+  </ng-container>
+</ion-list>
+
+<ion-title>Describe your architecture</ion-title>
+<ion-list>
+  <ion-textarea
+    placeholder="e.g. Solid architecture, microservices..."
+    [autoGrow]="true"
+    value=""
+  ></ion-textarea>
+</ion-list>
