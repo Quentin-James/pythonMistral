@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/MistralPromptAngular.iml" filepath="$PROJECT_DIR$/.idea/MistralPromptAngular.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Micro-serviceIA.iml" filepath="$PROJECT_DIR$/.idea/Micro-serviceIA.iml" />
     </modules>
   </component>
 </project>
