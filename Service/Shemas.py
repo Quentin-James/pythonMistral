@@ -77,7 +77,7 @@ def main():
     try:
         with Mistral(api_key=api_key) as mistral:
             res = mistral.chat.complete(
-                model="mistral-medium",
+                model="mistral-small",
                 messages=[
                     {
                         "content": "make a shema of a python application structure",

@@ -20,7 +20,8 @@ async def lifespan(app):
         await asyncio.sleep(0.5)
         try:
             # exécuter l'ouverture du navigateur dans un thread pour éviter tout blocage
-            await asyncio.to_thread(webbrowser.open, url, 2)
+            # Utilise 0 pour ouvrir dans la même fenêtre/onglet au lieu de créer un nouveau
+            await asyncio.to_thread(webbrowser.open, url, 0)
         except Exception:
             pass
     yield
@@ -52,7 +53,7 @@ async def get_schema_pdf(prompt: Optional[str] = Query(None, description="Prompt
         plain = strip_markdown(text)
 
         # Génère le PDF en mémoire via reportlab (opération bloquante)
-        buf = io.BytesIO()
+        buf = io.BytesIO()#tampon mémoire
         await asyncio.to_thread(text_to_pdf, plain, buf)
         buf.seek(0)
 
