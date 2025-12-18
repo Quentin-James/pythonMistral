@@ -1,6 +1,0 @@
-fastapi
-uvicorn[standard]
-reportlab
-python-dotenv
-mistralai
-
