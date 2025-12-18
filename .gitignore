@@ -1,10 +1,37 @@
-# Ignore the requirement&command directory
+# Ignore the requirement&command folder contents (requested)
 /requirement&command/
 
-# Ignore environment file containing secrets
-.env
-
-# Python cache and compiled files
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Editor folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (frontend)
+node_modules/
+
+# Generated PDF/fonts etc
+fonts/
+
+# Ignore build, dist
+build/
+dist/
+
+# Local gitignore rules end
 
